@@ -317,7 +317,7 @@ export const INITIAL_SETTINGS: SiteSettings = {
   ogImage: '/media/hero-poster.webp',
   homePageSlug: 'home-copy',
   seatsRemaining: 12,
-  eventStartsAt: '2026-11-29T10:00:00+05:30',
+  eventStartsAt: '2026-12-20T10:00:00+05:30',
   registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
   registerLabel: 'Register Now 33% Off',
   facebookPixelId: '762245465547904',
@@ -467,7 +467,7 @@ export const INITIAL_PAGES: LandingPage[] = [
     theme: 'classic',
     registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
     registerLabel: 'Register Now 33% Off',
-    eventStartsAt: '2026-11-29T10:00:00+05:30',
+    eventStartsAt: '2026-12-20T10:00:00+05:30',
     updatedAt: '2026-10-26T08:30:00.000Z',
     domains: [
       {
@@ -513,7 +513,7 @@ export const INITIAL_PAGES: LandingPage[] = [
           },
           alignment: 'center',
           pills: [
-            { icon: 'calendar', label: '29th November' },
+            { icon: 'calendar', label: '20th December' },
             { icon: 'calendar', label: 'Sunday' },
             { icon: 'clock', label: '10:00 AM - 3:00 PM' },
             { icon: 'pin', label: 'Vimtara Hall' },
@@ -993,7 +993,7 @@ export const INITIAL_PAGES: LandingPage[] = [
         data: {
           heading: 'Secure Your Pass',
           highlight: 'Today',
-          headingEnd: 'for 29th November',
+          headingEnd: 'for 20th December',
           description: 'Limited seats available. Choose your pass tier and join us live in Raipur.',
           seatsText: 'Only 12 seats remaining',
           button: {
@@ -1023,7 +1023,7 @@ export const INITIAL_PAGES: LandingPage[] = [
     theme: 'classic',
     registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
     registerLabel: 'Register Now',
-    eventStartsAt: '2026-11-29T10:00:00+05:30',
+    eventStartsAt: '2026-12-20T10:00:00+05:30',
     updatedAt: '2026-09-04T06:30:05.202Z',
     domains: [],
     sections: [

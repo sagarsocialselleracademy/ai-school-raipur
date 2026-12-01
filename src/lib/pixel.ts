@@ -67,7 +67,7 @@ export const PixelTracker = {
     trackPixel('ViewContent', {
       content_name: details?.name || "Raipur's Most Advanced AI & Automation Workshop by Lakshit Sethiya",
       content_category: 'Physical Workshop',
-      content_ids: ['ai-workshop-raipur-29-nov'],
+      content_ids: ['ai-workshop-raipur-20-dec'],
       content_type: 'product',
       value: details?.price || 1999,
       currency: 'INR',
@@ -87,7 +87,7 @@ export const PixelTracker = {
       content_ids: [
         ticketDetails?.name
           ? `ticket-${ticketDetails.name.toLowerCase().replace(/\s+/g, '-')}`
-          : 'ai-workshop-raipur-29-nov',
+          : 'ai-workshop-raipur-20-dec',
       ],
       value: ticketDetails?.price || 1999,
       currency: 'INR',
@@ -109,7 +109,7 @@ export const PixelTracker = {
   purchase: (details?: { transactionId?: string; amount?: number }) => {
     trackPixel('Purchase', {
       content_name: "Raipur's Most Advanced AI & Automation Workshop by Lakshit Sethiya",
-      content_ids: ['ai-workshop-raipur-29-nov'],
+      content_ids: ['ai-workshop-raipur-20-dec'],
       content_type: 'product',
       value: details?.amount || 1999,
       currency: 'INR',

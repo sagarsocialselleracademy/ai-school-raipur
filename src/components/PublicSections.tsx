@@ -499,7 +499,7 @@ export function closePassModal() {
 }
 
 export function Topbar({ settings }: { settings: SiteSettings }) {
-  const targetIso = settings.eventStartsAt || '2026-11-29T10:00:00+05:30';
+  const targetIso = settings.eventStartsAt || '2026-12-20T10:00:00+05:30';
   const { timeString, expired } = useCountdown(targetIso);
   const checkoutUrl = 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view';
 
@@ -1097,12 +1097,12 @@ function HeroSectionBlock({
       <div className="pill-row">
         {(() => {
           const arr = asArr(data.pills);
-          const datePill = arr.find((p) => asStr(p.label).includes('November') || (asStr(p.icon) === 'calendar' && !asStr(p.label).includes('Sunday'))) || { icon: 'calendar', label: '29th November' };
+          const datePill = arr.find((p) => asStr(p.label).includes('December') || asStr(p.label).includes('November') || (asStr(p.icon) === 'calendar' && !asStr(p.label).includes('Sunday'))) || { icon: 'calendar', label: '20th December' };
           const dayPill = arr.find((p) => asStr(p.label).toLowerCase().includes('sunday')) || { icon: 'calendar', label: 'Sunday' };
           const timePill = arr.find((p) => asStr(p.label).includes('AM') || asStr(p.icon) === 'clock') || { icon: 'clock', label: '10:00 AM - 3:00 PM' };
           const locPill = arr.find((p) => asStr(p.label).includes('Vimtara') || asStr(p.icon) === 'pin') || { icon: 'pin', label: 'Vimtara Hall' };
           const list = [
-            { icon: 'calendar', label: asStr(datePill.label, '29th November') },
+            { icon: 'calendar', label: asStr(datePill.label, '20th December') },
             { icon: 'calendar', label: asStr(dayPill.label, 'Sunday') },
             { icon: 'clock', label: asStr(timePill.label, '10:00 AM - 3:00 PM') },
             { icon: 'pin', label: asStr(locPill.label).replace(', Raipur', '').trim() || 'Vimtara Hall' },
@@ -1650,7 +1650,7 @@ export function PassesBlock({
     seatsRemaining && seatsRemaining !== 60 && seatsRemaining !== 127 ? seatsRemaining : 12;
   const eyebrow = asStr(d.eyebrow, 'CHOOSE YOUR PASS');
   const heading = asStr(d.heading, 'Select Your Workshop Pass for');
-  const highlight = asStr(d.highlight, '29th November');
+  const highlight = asStr(d.highlight, '20th December');
   const headingEnd = asStr(d.headingEnd, '');
   const description =
     asStr(d.description) ||
@@ -2304,7 +2304,7 @@ function WhatYouLearnBlock({ data }: { data?: Record<string, any> }) {
         <div className="topics-footer-meta">
           <div className="topics-meta-item">
             <CalendarIcon size={16} />
-            <span>29 Nov</span>
+            <span>20 Dec</span>
           </div>
           <div className="topics-meta-item">
             <ClockIcon size={16} />
