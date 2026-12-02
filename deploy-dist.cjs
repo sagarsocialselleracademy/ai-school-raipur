@@ -20,7 +20,7 @@ fs.writeFileSync(path.join(distDir, 'CNAME'), 'aischoolraipur.com');
 console.log('2. Pushing source code to main branch...');
 try {
   execSync('git add -A', { cwd: projectDir, env, stdio: 'inherit' });
-  execSync('git commit -m "Deploy: update all checkout links to QlFSCMN and replace pass text with registration (v71)"', { cwd: projectDir, env, stdio: 'inherit' });
+  execSync('git commit -m "Deploy: update bottom CTA button label to Book My Seat (v72)"', { cwd: projectDir, env, stdio: 'inherit' });
 } catch {}
 execSync('git push origin main', { cwd: projectDir, env, stdio: 'inherit' });
 

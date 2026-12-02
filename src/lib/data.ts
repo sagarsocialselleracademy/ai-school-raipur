@@ -967,7 +967,7 @@ export const INITIAL_PAGES: LandingPage[] = [
           description: 'Limited seats available, book your seats and join us live in Raipur.',
           seatsText: 'Only 12 seats remaining',
           button: {
-            label: 'Register Yourself. Book Your Seat →',
+            label: 'Book My Seat →',
             url: 'https://rzp.io/rzp/QlFSCMN',
           },
           note: '🔒 100% Secure Checkout via Razorpay · Instant Confirmation on WhatsApp & Email',
