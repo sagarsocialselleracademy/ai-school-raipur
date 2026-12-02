@@ -170,7 +170,7 @@ export const WORKSHOP_PASSES: WorkshopPass[] = [
     price: 1999,
     originalPrice: 2999,
     discountText: 'Limited Time Discount - ₹1999',
-    url: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
+    url: 'https://rzp.io/rzp/QlFSCMN',
     features: [
       { text: '4 Hour Session' },
       { text: 'Prompts & Recording' },
@@ -185,7 +185,7 @@ export const WORKSHOP_PASSES: WorkshopPass[] = [
     price: 2999,
     originalPrice: 4499,
     discountText: 'Early Discounted Seats - ₹2999',
-    url: 'https://rzp.io/rzp/b4ddaY2g',
+    url: 'https://rzp.io/rzp/QlFSCMN',
     features: [
       { text: '4 Hour Session' },
       { text: 'Tea Included' },
@@ -202,7 +202,7 @@ export const WORKSHOP_PASSES: WorkshopPass[] = [
     price: 4999,
     originalPrice: 6999,
     discountText: 'Early Discounted Seats - ₹4999',
-    url: 'https://rzp.io/rzp/zTWDhdP',
+    url: 'https://rzp.io/rzp/QlFSCMN',
     features: [
       { text: '4 Hour Session' },
       { text: 'Tea Included' },
@@ -317,7 +317,7 @@ export const INITIAL_SETTINGS: SiteSettings = {
   homePageSlug: 'home-copy',
   seatsRemaining: 12,
   eventStartsAt: '2026-12-06T10:30:00+05:30',
-  registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
+  registerUrl: 'https://rzp.io/rzp/QlFSCMN',
   registerLabel: 'Register Now 33% Off',
   facebookPixelId: '762245465547904',
   footerJson: {
@@ -327,12 +327,12 @@ export const INITIAL_SETTINGS: SiteSettings = {
     attribution: 'AI School Raipur · Powered by Social Seller',
     tagline: 'By Lakshit Sethiya',
     ctaLabel: 'Register Now 33% Off',
-    ctaUrl: '#passes',
+    ctaUrl: 'https://rzp.io/rzp/QlFSCMN',
     linkGroups: [
       {
         title: 'Quick Links',
         links: [
-          { label: 'Passes', url: '#passes' },
+          { label: 'Register', url: 'https://rzp.io/rzp/QlFSCMN' },
           { label: 'FAQ', url: '#faq' },
           { label: 'Contact', url: '#contact' },
         ],
@@ -346,7 +346,7 @@ export const INITIAL_NAVIGATION: NavItem[] = [
   { id: 'nav-3', label: 'Instructor', type: 'ANCHOR', url: '#instructor', enabled: true },
   { id: 'nav-4', label: 'Proof', type: 'ANCHOR', url: '#proof', enabled: true },
   { id: 'nav-5', label: 'FAQ', type: 'ANCHOR', url: '#faq', enabled: true },
-  { id: 'nav-6', label: 'Register', type: 'ANCHOR', url: '#passes', enabled: true },
+  { id: 'nav-6', label: 'Register', type: 'EXTERNAL', url: 'https://rzp.io/rzp/QlFSCMN', enabled: true },
 ];
 
 export const INITIAL_FAQS: FaqItem[] = [
@@ -442,7 +442,7 @@ export const INITIAL_COURSES: CourseItem[] = [
     price: 2499,
     discountPrice: 1999,
     ctaLabel: 'Register Now',
-    ctaUrl: 'https://rzp.io/rzp/3nLQzNx',
+    ctaUrl: 'https://rzp.io/rzp/QlFSCMN',
     status: 'PUBLISHED',
   },
 ];
@@ -464,7 +464,7 @@ export const INITIAL_PAGES: LandingPage[] = [
     ogImage: '/media/hero-poster.webp',
     facebookPixelId: '762245465547904',
     theme: 'classic',
-    registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
+    registerUrl: 'https://rzp.io/rzp/QlFSCMN',
     registerLabel: 'Register Now 33% Off',
     eventStartsAt: '2026-12-06T10:30:00+05:30',
     updatedAt: '2026-10-26T08:30:00.000Z',
@@ -522,7 +522,7 @@ export const INITIAL_PAGES: LandingPage[] = [
           seatsText: 'Only 12 seats remaining',
           primaryButton: {
             label: 'Register Now 33% Off →',
-            url: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
+            url: 'https://rzp.io/rzp/QlFSCMN',
           },
           secondaryButton: { label: '', url: '' },
         },
@@ -757,7 +757,7 @@ export const INITIAL_PAGES: LandingPage[] = [
           ],
           cta: {
             label: 'Reserve Your Seat Now →',
-            url: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
+            url: 'https://rzp.io/rzp/QlFSCMN',
           },
         },
       },
@@ -961,14 +961,14 @@ export const INITIAL_PAGES: LandingPage[] = [
         enabled: true,
         sortOrder: 15,
         data: {
-          heading: 'Secure Your Pass',
+          heading: 'Secure Your Registration',
           highlight: 'Today',
           headingEnd: 'for 6th December',
-          description: 'Limited seats available. Choose your pass tier and join us live in Raipur.',
+          description: 'Limited seats available, book your seats and join us live in Raipur.',
           seatsText: 'Only 12 seats remaining',
           button: {
-            label: 'Choose Your Pass →',
-            url: '#passes',
+            label: 'Register Yourself. Book Your Seat →',
+            url: 'https://rzp.io/rzp/QlFSCMN',
           },
           note: '🔒 100% Secure Checkout via Razorpay · Instant Confirmation on WhatsApp & Email',
         },
@@ -991,7 +991,7 @@ export const INITIAL_PAGES: LandingPage[] = [
     ogImage: '/media/hero-poster.webp',
     facebookPixelId: '',
     theme: 'classic',
-    registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
+    registerUrl: 'https://rzp.io/rzp/QlFSCMN',
     registerLabel: 'Register Now',
     eventStartsAt: '2026-12-06T10:30:00+05:30',
     updatedAt: '2026-09-04T06:30:05.202Z',
@@ -1027,7 +1027,7 @@ export const INITIAL_PAGES: LandingPage[] = [
           seatsText: '17 seats remaining. Register now!',
           primaryButton: {
             label: 'Register Now →',
-            url: 'https://rzp.io/rzp/57Mrm3z',
+            url: 'https://rzp.io/rzp/QlFSCMN',
           },
           secondaryButton: { label: '', url: '' },
         },

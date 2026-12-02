@@ -21,14 +21,14 @@ import {
 
 const STORAGE_KEYS = {
   AUTH: 'aischool_auth_token',
-  SETTINGS: 'aischool_settings_v70',
-  PAGES: 'aischool_pages_v70',
-  NAV: 'aischool_nav_v70',
-  COURSES: 'aischool_courses_v70',
-  TESTIMONIALS: 'aischool_testimonials_v70',
-  FAQS: 'aischool_faqs_v70',
-  LEADS: 'aischool_leads_v70',
-  MEDIA: 'aischool_media_v70',
+  SETTINGS: 'aischool_settings_v71',
+  PAGES: 'aischool_pages_v71',
+  NAV: 'aischool_nav_v71',
+  COURSES: 'aischool_courses_v71',
+  TESTIMONIALS: 'aischool_testimonials_v71',
+  FAQS: 'aischool_faqs_v71',
+  LEADS: 'aischool_leads_v71',
+  MEDIA: 'aischool_media_v71',
 };
 
 // Automatic Cache Purge: Clean up any stale localStorage from older deployments so all visitors get fresh sections
@@ -37,7 +37,7 @@ if (typeof window !== 'undefined') {
     const keysToRemove: string[] = [];
     for (let i = 0; i < localStorage.length; i++) {
       const k = localStorage.key(i);
-      if (k && k.startsWith('aischool_') && !k.endsWith('_v70') && k !== STORAGE_KEYS.AUTH) {
+      if (k && k.startsWith('aischool_') && !k.endsWith('_v71') && k !== STORAGE_KEYS.AUTH) {
         keysToRemove.push(k);
       }
     }

@@ -93,7 +93,7 @@ export const PixelTracker = {
       currency: 'INR',
       num_items: 1,
       button_clicked: buttonLabel || 'Register Now 33% Off',
-      target_url: targetUrl || 'https://rzp.io/rzp/3nLQzNx',
+      target_url: targetUrl || 'https://rzp.io/rzp/QlFSCMN',
     });
   },
 

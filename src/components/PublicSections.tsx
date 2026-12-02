@@ -35,9 +35,9 @@ function isHashPlaceholder(url?: string): boolean {
   return HASH_TARGETS.has((url || '').trim().toLowerCase());
 }
 
-export function resolveButtonHref(url?: string, fallback = '#passes'): string {
+export function resolveButtonHref(url?: string, fallback = 'https://rzp.io/rzp/QlFSCMN'): string {
   const trimmed = (url || '').trim();
-  return trimmed || fallback.trim() || '#passes';
+  return trimmed || fallback.trim() || 'https://rzp.io/rzp/QlFSCMN';
 }
 
 export function resolveCtaHref(primaryUrl?: string, globalRegisterUrl?: string): string {
@@ -45,7 +45,7 @@ export function resolveCtaHref(primaryUrl?: string, globalRegisterUrl?: string):
   if (globalTrimmed && !isHashPlaceholder(globalTrimmed)) return globalTrimmed;
   const primaryTrimmed = (primaryUrl || '').trim();
   if (primaryTrimmed && !isHashPlaceholder(primaryTrimmed)) return primaryTrimmed;
-  return globalTrimmed || primaryTrimmed || '#passes';
+  return globalTrimmed || primaryTrimmed || 'https://rzp.io/rzp/QlFSCMN';
 }
 
 export function isExternalHref(href: string): boolean {
@@ -488,7 +488,7 @@ function ZapIcon({ size = 16 }: { size?: number }) {
 
 export function openPassModal() {
   if (typeof window !== 'undefined') {
-    window.location.href = 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view';
+    window.location.href = 'https://rzp.io/rzp/QlFSCMN';
   }
 }
 
@@ -501,7 +501,7 @@ export function closePassModal() {
 export function Topbar({ settings }: { settings: SiteSettings }) {
   const targetIso = settings.eventStartsAt || '2026-12-06T10:30:00+05:30';
   const { timeString, expired } = useCountdown(targetIso);
-  const checkoutUrl = 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view';
+  const checkoutUrl = 'https://rzp.io/rzp/QlFSCMN';
 
   const handleCtaClick = () => {
     PixelTracker.initiateCheckout(settings.registerLabel || 'Register Now', checkoutUrl);
@@ -735,7 +735,6 @@ export function PublicShell({
       {children}
       <PublicFooter settings={settings} />
       <ScrollTopButton />
-      <PassModal settings={settings} />
     </div>
   );
 }
@@ -994,7 +993,7 @@ export function CtaButton({
   label: string;
   subtext?: string | boolean;
 }) {
-  const checkoutUrl = 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view';
+  const checkoutUrl = 'https://rzp.io/rzp/QlFSCMN';
 
   const handleClick = () => {
     PixelTracker.initiateCheckout(label, checkoutUrl);
@@ -1076,12 +1075,12 @@ function HeroSectionBlock({
       </div>
       {asStr(data.eyebrow) ? (
         <a
-          href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+          href="https://rzp.io/rzp/QlFSCMN"
           target="_blank"
           rel="noopener noreferrer"
           className="badge-pill badge-pill--link"
           onClick={() =>
-            PixelTracker.initiateCheckout('Eyebrow Badge - Full Day Live AI Workshop', 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view')
+            PixelTracker.initiateCheckout('Eyebrow Badge - Full Day Live AI Workshop', 'https://rzp.io/rzp/QlFSCMN')
           }
         >
           <SectionIcon name="spark" size={14} />
@@ -1118,7 +1117,7 @@ function HeroSectionBlock({
       {asStr(asObj(data.primaryButton).label) ? (
         <div className="hero-cta">
           <CtaButton
-            href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+            href="https://rzp.io/rzp/QlFSCMN"
             label="Register Now 33% Off →"
           />
         </div>
@@ -1139,12 +1138,12 @@ function HeroSectionBlock({
       </div>
       <p className="seats hero-seats-top">
         <a
-          href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+          href="https://rzp.io/rzp/QlFSCMN"
           target="_blank"
           rel="noopener noreferrer"
           className="seats-link"
           onClick={() =>
-            PixelTracker.initiateCheckout('Seats Urgency - Under Video', 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view')
+            PixelTracker.initiateCheckout('Seats Urgency - Under Video', 'https://rzp.io/rzp/QlFSCMN')
           }
         >
           <span className="seats-highlight">⚡ 12 seats remaining, register now</span>
@@ -1152,12 +1151,12 @@ function HeroSectionBlock({
       </p>
       {(asStr(data.originalPrice) || asStr(data.price)) && (
         <a
-          href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+          href="https://rzp.io/rzp/QlFSCMN"
           target="_blank"
           rel="noopener noreferrer"
           className="price-pill price-pill--link"
           onClick={() =>
-            PixelTracker.initiateCheckout('Price Pill - Hero', 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view')
+            PixelTracker.initiateCheckout('Price Pill - Hero', 'https://rzp.io/rzp/QlFSCMN')
           }
         >
           <SectionIcon name="tag" size={16} />
@@ -1168,7 +1167,7 @@ function HeroSectionBlock({
       )}
       <div className="hero-cta hero-cta--below-video">
         <CtaButton
-          href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+          href="https://rzp.io/rzp/QlFSCMN"
           label="Register Now 33% Off →"
         />
       </div>
@@ -1607,8 +1606,8 @@ export function PassesBlock({
   const d = data || {};
   const safeSeats =
     seatsRemaining && seatsRemaining !== 60 && seatsRemaining !== 127 ? seatsRemaining : 12;
-  const eyebrow = asStr(d.eyebrow, 'CHOOSE YOUR PASS');
-  const heading = asStr(d.heading, 'Select Your Workshop Pass for');
+  const eyebrow = asStr(d.eyebrow, 'WORKSHOP REGISTRATION');
+  const heading = asStr(d.heading, 'Secure Your Registration for');
   const highlight = asStr(d.highlight, '6th December');
   const headingEnd = asStr(d.headingEnd, '');
   const description =
@@ -1626,12 +1625,12 @@ export function PassesBlock({
         <p className="eyebrow">{eyebrow}</p>
         <h2 className="heading">
           <a
-            href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+            href="https://rzp.io/rzp/QlFSCMN"
             target="_blank"
             rel="noopener noreferrer"
             className="heading-link-checkout"
             onClick={() =>
-              PixelTracker.initiateCheckout('Select Your Workshop Pass Heading', 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view')
+              PixelTracker.initiateCheckout('Select Your Workshop Pass Heading', 'https://rzp.io/rzp/QlFSCMN')
             }
           >
             {heading} {highlight ? <em>{highlight}</em> : null} {headingEnd}
@@ -1640,12 +1639,12 @@ export function PassesBlock({
         {description ? <p className="lede lede--tickets lede--passes">{description}</p> : null}
         {seatsText ? (
           <a
-            href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+            href="https://rzp.io/rzp/QlFSCMN"
             target="_blank"
             rel="noopener noreferrer"
             className="tickets-urgency-pill passes-urgency-pill tickets-urgency-pill--link"
             onClick={() =>
-              PixelTracker.initiateCheckout('Urgency Pill - Passes', 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view')
+              PixelTracker.initiateCheckout('Urgency Pill - Passes', 'https://rzp.io/rzp/QlFSCMN')
             }
           >
             <span className="tickets-urgency-dot" />
@@ -2040,12 +2039,12 @@ function CtaSectionBlock({
         {asStr(data.seatsText) ? (
           <p className="seats">
             <a
-              href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+              href="https://rzp.io/rzp/QlFSCMN"
               target="_blank"
               rel="noopener noreferrer"
               className="seats-link"
               onClick={() =>
-                PixelTracker.initiateCheckout('Seats Text - CTA', 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view')
+                PixelTracker.initiateCheckout('Seats Text - CTA', 'https://rzp.io/rzp/QlFSCMN')
               }
             >
               {asStr(data.seatsText).replace(/(?:60|127)\s*seats/gi, '12 seats')}
@@ -2276,12 +2275,12 @@ function WhatYouLearnBlock({ data }: { data?: Record<string, any> }) {
         </div>
 
         <a
-          href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
+          href="https://rzp.io/rzp/QlFSCMN"
           target="_blank"
           rel="noopener noreferrer"
           className="topics-reserve-btn"
           onClick={() =>
-            PixelTracker.initiateCheckout('Reserve my seat - Curriculum', 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view')
+            PixelTracker.initiateCheckout('Reserve my seat - Curriculum', 'https://rzp.io/rzp/QlFSCMN')
           }
         >
           <span>Reserve my seat</span>
@@ -2304,7 +2303,7 @@ export function EventTimelineBlock({ data }: { data?: Record<string, any> }) {
   const items = asArr(d.items);
   const cta = asObj(d.cta);
   const ctaLabel = asStr(cta.label, 'Register Now 33% Off →');
-  const ctaUrl = asStr(cta.url, 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view');
+  const ctaUrl = asStr(cta.url, 'https://rzp.io/rzp/QlFSCMN');
 
   return (
     <section className="section container timeline-section" id="timeline">
