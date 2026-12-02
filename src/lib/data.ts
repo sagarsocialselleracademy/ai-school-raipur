@@ -316,7 +316,7 @@ export const INITIAL_SETTINGS: SiteSettings = {
   ogImage: '/media/hero-poster.webp',
   homePageSlug: 'home-copy',
   seatsRemaining: 12,
-  eventStartsAt: '2026-12-06T10:00:00+05:30',
+  eventStartsAt: '2026-12-06T10:30:00+05:30',
   registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
   registerLabel: 'Register Now 33% Off',
   facebookPixelId: '762245465547904',
@@ -466,7 +466,7 @@ export const INITIAL_PAGES: LandingPage[] = [
     theme: 'classic',
     registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
     registerLabel: 'Register Now 33% Off',
-    eventStartsAt: '2026-12-06T10:00:00+05:30',
+    eventStartsAt: '2026-12-06T10:30:00+05:30',
     updatedAt: '2026-10-26T08:30:00.000Z',
     domains: [
       {
@@ -514,8 +514,8 @@ export const INITIAL_PAGES: LandingPage[] = [
           pills: [
             { icon: 'calendar', label: '6th December' },
             { icon: 'calendar', label: 'Sunday' },
-            { icon: 'clock', label: '10:00 AM - 2:00 PM' },
-            { icon: 'pin', label: 'Vimtara Hall' },
+            { icon: 'clock', label: '10:30 AM - 2:00 PM' },
+            { icon: 'pin', label: 'Aarambh Raipur' },
           ],
           originalPrice: '₹2999',
           price: '₹1999 only',
@@ -731,7 +731,7 @@ export const INITIAL_PAGES: LandingPage[] = [
             {
               time: '10:00 AM',
               title: 'Audience Arrival & Registration Start',
-              description: 'Doors open at Vimtara Hall. Welcome, attendee check-in, and seating arrangement.',
+              description: 'Doors open at Aarambh Raipur. Welcome, attendee check-in, and seating arrangement.',
               icon: 'clock',
             },
             {
@@ -744,8 +744,14 @@ export const INITIAL_PAGES: LandingPage[] = [
             },
             {
               time: '2:00 PM',
-              title: 'Event End & High Tea Start',
-              description: 'Workshop wrap-up, Q&A, photo sessions, and networking over high tea.',
+              title: 'Event End',
+              description: 'Workshop wrap-up, Q&A, and closing remarks.',
+              icon: 'clock',
+            },
+            {
+              time: '2:00 PM - 2:30 PM',
+              title: 'High Tea & Personal Photo Session',
+              description: 'Connect with fellow attendees over high tea and personal photo session with Lakshit Sethiya.',
               icon: 'spark',
             },
           ],
@@ -987,7 +993,7 @@ export const INITIAL_PAGES: LandingPage[] = [
     theme: 'classic',
     registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
     registerLabel: 'Register Now',
-    eventStartsAt: '2026-12-06T10:00:00+05:30',
+    eventStartsAt: '2026-12-06T10:30:00+05:30',
     updatedAt: '2026-09-04T06:30:05.202Z',
     domains: [],
     sections: [

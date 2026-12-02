@@ -499,7 +499,7 @@ export function closePassModal() {
 }
 
 export function Topbar({ settings }: { settings: SiteSettings }) {
-  const targetIso = settings.eventStartsAt || '2026-12-06T10:00:00+05:30';
+  const targetIso = settings.eventStartsAt || '2026-12-06T10:30:00+05:30';
   const { timeString, expired } = useCountdown(targetIso);
   const checkoutUrl = 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view';
 
@@ -1099,13 +1099,13 @@ function HeroSectionBlock({
           const arr = asArr(data.pills);
           const datePill = arr.find((p) => asStr(p.label).includes('December') || asStr(p.label).includes('November') || (asStr(p.icon) === 'calendar' && !asStr(p.label).includes('Sunday'))) || { icon: 'calendar', label: '6th December' };
           const dayPill = arr.find((p) => asStr(p.label).toLowerCase().includes('sunday')) || { icon: 'calendar', label: 'Sunday' };
-          const timePill = arr.find((p) => asStr(p.label).includes('AM') || asStr(p.icon) === 'clock') || { icon: 'clock', label: '10:00 AM - 2:00 PM' };
-          const locPill = arr.find((p) => asStr(p.label).includes('Vimtara') || asStr(p.icon) === 'pin') || { icon: 'pin', label: 'Vimtara Hall' };
+          const timePill = arr.find((p) => asStr(p.label).includes('AM') || asStr(p.icon) === 'clock') || { icon: 'clock', label: '10:30 AM - 2:00 PM' };
+          const locPill = arr.find((p) => asStr(p.label).includes('Aarambh') || asStr(p.label).includes('Vimtara') || asStr(p.icon) === 'pin') || { icon: 'pin', label: 'Aarambh Raipur' };
           const list = [
             { icon: 'calendar', label: asStr(datePill.label, '6th December') },
             { icon: 'calendar', label: asStr(dayPill.label, 'Sunday') },
-            { icon: 'clock', label: asStr(timePill.label, '10:00 AM - 2:00 PM') },
-            { icon: 'pin', label: asStr(locPill.label).replace(', Raipur', '').trim() || 'Vimtara Hall' },
+            { icon: 'clock', label: asStr(timePill.label, '10:30 AM - 2:00 PM') },
+            { icon: 'pin', label: asStr(locPill.label, 'Aarambh Raipur').replace(', Raipur', '').trim() || 'Aarambh Raipur' },
           ];
           return list.map((pill) => (
             <span key={pill.label} className="event-pill">
@@ -1613,7 +1613,7 @@ export function PassesBlock({
   const headingEnd = asStr(d.headingEnd, '');
   const description =
     asStr(d.description) ||
-    "Raipur's Most Advanced AI & Automation Workshop by Lakshit Sethiya · Vimtara Hall, Raipur (10:00 AM TO 02:00 PM)";
+    "Raipur's Most Advanced AI & Automation Workshop by Lakshit Sethiya · Aarambh Raipur (10:30 AM TO 02:00 PM)";
   const seatsText =
     (asStr(d.seatsText) ? asStr(d.seatsText).replace(/(?:60|127)\s*seats/gi, '12 seats') : '') ||
     `Only ${safeSeats} seats remaining. Early discounted seats are filling fast!`;
@@ -2267,11 +2267,11 @@ function WhatYouLearnBlock({ data }: { data?: Record<string, any> }) {
           </div>
           <div className="topics-meta-item">
             <ClockIcon size={16} />
-            <span>10 AM – 2 PM</span>
+            <span>10:30 AM – 2 PM</span>
           </div>
           <div className="topics-meta-item">
             <MapPinIcon size={16} />
-            <span>Vimtara Hall, Raipur</span>
+            <span>Aarambh Raipur</span>
           </div>
         </div>
 
