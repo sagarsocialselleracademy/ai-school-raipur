@@ -1099,12 +1099,12 @@ function HeroSectionBlock({
           const arr = asArr(data.pills);
           const datePill = arr.find((p) => asStr(p.label).includes('December') || asStr(p.label).includes('November') || (asStr(p.icon) === 'calendar' && !asStr(p.label).includes('Sunday'))) || { icon: 'calendar', label: '6th December' };
           const dayPill = arr.find((p) => asStr(p.label).toLowerCase().includes('sunday')) || { icon: 'calendar', label: 'Sunday' };
-          const timePill = arr.find((p) => asStr(p.label).includes('AM') || asStr(p.icon) === 'clock') || { icon: 'clock', label: '10:00 AM - 3:00 PM' };
+          const timePill = arr.find((p) => asStr(p.label).includes('AM') || asStr(p.icon) === 'clock') || { icon: 'clock', label: '10:00 AM - 2:00 PM' };
           const locPill = arr.find((p) => asStr(p.label).includes('Vimtara') || asStr(p.icon) === 'pin') || { icon: 'pin', label: 'Vimtara Hall' };
           const list = [
             { icon: 'calendar', label: asStr(datePill.label, '6th December') },
             { icon: 'calendar', label: asStr(dayPill.label, 'Sunday') },
-            { icon: 'clock', label: asStr(timePill.label, '10:00 AM - 3:00 PM') },
+            { icon: 'clock', label: asStr(timePill.label, '10:00 AM - 2:00 PM') },
             { icon: 'pin', label: asStr(locPill.label).replace(', Raipur', '').trim() || 'Vimtara Hall' },
           ];
           return list.map((pill) => (
@@ -1166,47 +1166,6 @@ function HeroSectionBlock({
           <span className="price-pill-tag">Limited Time Discount</span>
         </a>
       )}
-      <div className="hero-passes-row">
-        <a
-          href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hero-pass-chip hero-pass-chip--silver"
-          onClick={() =>
-            PixelTracker.initiateCheckout('Silver Pass Chip', 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view')
-          }
-        >
-          <SectionIcon name="ticket" size={14} />
-          <span>Silver Pass · ₹1999</span>
-          <span className="hero-pass-chip__tag hero-pass-chip__tag--silver">Limited Offer</span>
-        </a>
-        <a
-          href="https://rzp.io/rzp/b4ddaY2g"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hero-pass-chip hero-pass-chip--gold"
-          onClick={() =>
-            PixelTracker.initiateCheckout('Gold Pass Chip', 'https://rzp.io/rzp/b4ddaY2g')
-          }
-        >
-          <SectionIcon name="spark" size={14} />
-          <span>Gold Pass · ₹2999</span>
-          <span className="hero-pass-chip__tag">Popular</span>
-        </a>
-        <a
-          href="https://rzp.io/rzp/zTWDhdP"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hero-pass-chip hero-pass-chip--vip"
-          onClick={() =>
-            PixelTracker.initiateCheckout('VIP Pass Chip', 'https://rzp.io/rzp/zTWDhdP')
-          }
-        >
-          <SectionIcon name="star" size={14} />
-          <span>VIP Pass · ₹4999</span>
-          <span className="hero-pass-chip__tag">VIP</span>
-        </a>
-      </div>
       <div className="hero-cta hero-cta--below-video">
         <CtaButton
           href="https://pages.razorpay.com/pl_TssC8YodCsa06i/view"
@@ -1654,7 +1613,7 @@ export function PassesBlock({
   const headingEnd = asStr(d.headingEnd, '');
   const description =
     asStr(d.description) ||
-    "Raipur's Most Advanced AI & Automation Workshop by Lakshit Sethiya · Vimtara Hall, Raipur (10:00 AM TO 03:00 PM)";
+    "Raipur's Most Advanced AI & Automation Workshop by Lakshit Sethiya · Vimtara Hall, Raipur (10:00 AM TO 02:00 PM)";
   const seatsText =
     (asStr(d.seatsText) ? asStr(d.seatsText).replace(/(?:60|127)\s*seats/gi, '12 seats') : '') ||
     `Only ${safeSeats} seats remaining. Early discounted seats are filling fast!`;
@@ -2308,7 +2267,7 @@ function WhatYouLearnBlock({ data }: { data?: Record<string, any> }) {
           </div>
           <div className="topics-meta-item">
             <ClockIcon size={16} />
-            <span>10 AM – 3 PM</span>
+            <span>10 AM – 2 PM</span>
           </div>
           <div className="topics-meta-item">
             <MapPinIcon size={16} />
@@ -2342,20 +2301,7 @@ export function EventTimelineBlock({ data }: { data?: Record<string, any> }) {
   const description =
     asStr(d.description) ||
     'A carefully structured, power-packed day designed to take you from foundational AI prompting to automated enterprise workflows.';
-  const rawItems = asArr(d.items);
-  const items = rawItems.map((item) => {
-    const time = asStr(item.time);
-    const title = asStr(item.title);
-    const isGoldVip = time.includes('3:00 PM') || time.includes('5:00 PM') || title.toLowerCase().includes('doubt session') || title.toLowerCase().includes('end of the event');
-    if (isGoldVip) {
-      return {
-        ...item,
-        badge: item.badge || 'GOLD & VIP PASSES ONLY',
-        highlight: true,
-      };
-    }
-    return item;
-  });
+  const items = asArr(d.items);
   const cta = asObj(d.cta);
   const ctaLabel = asStr(cta.label, 'Register Now 33% Off →');
   const ctaUrl = asStr(cta.url, 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view');
