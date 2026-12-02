@@ -173,7 +173,6 @@ export const WORKSHOP_PASSES: WorkshopPass[] = [
     url: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
     features: [
       { text: '4 Hour Session' },
-      { text: 'Networking Lunch Included' },
       { text: 'Prompts & Recording' },
       { text: 'Limited Time Discount - ₹1999' },
     ],
@@ -189,7 +188,7 @@ export const WORKSHOP_PASSES: WorkshopPass[] = [
     url: 'https://rzp.io/rzp/b4ddaY2g',
     features: [
       { text: '4 Hour Session' },
-      { text: 'Networking Lunch Included + Tea' },
+      { text: 'Tea Included' },
       { text: 'Prompts & Recording' },
       { text: '2 hour Extra Doubt Session', highlight: true },
       { text: 'Early Discounted Seats - ₹2999' },
@@ -206,7 +205,7 @@ export const WORKSHOP_PASSES: WorkshopPass[] = [
     url: 'https://rzp.io/rzp/zTWDhdP',
     features: [
       { text: '4 Hour Session' },
-      { text: 'Lunch Included + Tea' },
+      { text: 'Tea Included' },
       { text: 'Prompts & Recording' },
       { text: '2 hour Extra Doubt Session', highlight: true },
       { text: 'Front Row Seats (only 20)', highlight: true },
@@ -317,7 +316,7 @@ export const INITIAL_SETTINGS: SiteSettings = {
   ogImage: '/media/hero-poster.webp',
   homePageSlug: 'home-copy',
   seatsRemaining: 12,
-  eventStartsAt: '2026-12-20T10:00:00+05:30',
+  eventStartsAt: '2026-12-06T10:00:00+05:30',
   registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
   registerLabel: 'Register Now 33% Off',
   facebookPixelId: '762245465547904',
@@ -467,7 +466,7 @@ export const INITIAL_PAGES: LandingPage[] = [
     theme: 'classic',
     registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
     registerLabel: 'Register Now 33% Off',
-    eventStartsAt: '2026-12-20T10:00:00+05:30',
+    eventStartsAt: '2026-12-06T10:00:00+05:30',
     updatedAt: '2026-10-26T08:30:00.000Z',
     domains: [
       {
@@ -513,7 +512,7 @@ export const INITIAL_PAGES: LandingPage[] = [
           },
           alignment: 'center',
           pills: [
-            { icon: 'calendar', label: '20th December' },
+            { icon: 'calendar', label: '6th December' },
             { icon: 'calendar', label: 'Sunday' },
             { icon: 'clock', label: '10:00 AM - 3:00 PM' },
             { icon: 'pin', label: 'Vimtara Hall' },
@@ -762,14 +761,6 @@ export const INITIAL_PAGES: LandingPage[] = [
               icon: 'video',
             },
             {
-              time: '2:00 PM - 3:00 PM',
-              title: 'Networking Lunch',
-              description: 'Connect with fellow founders, leaders, and creators over a delicious hot buffet lunch included with your pass.',
-              badge: 'LUNCH INCLUDED',
-              highlight: true,
-              icon: 'utensils',
-            },
-            {
               time: '3:00 PM',
               title: 'Doubt Session Start (Gold & VIP Passes Only)',
               description: 'Open floor for in-depth Q&A. Bring your exact business challenges and get live 1-on-1 solutions. (Included in Gold & VIP Passes Only)',
@@ -993,7 +984,7 @@ export const INITIAL_PAGES: LandingPage[] = [
         data: {
           heading: 'Secure Your Pass',
           highlight: 'Today',
-          headingEnd: 'for 20th December',
+          headingEnd: 'for 6th December',
           description: 'Limited seats available. Choose your pass tier and join us live in Raipur.',
           seatsText: 'Only 12 seats remaining',
           button: {
@@ -1023,7 +1014,7 @@ export const INITIAL_PAGES: LandingPage[] = [
     theme: 'classic',
     registerUrl: 'https://pages.razorpay.com/pl_TssC8YodCsa06i/view',
     registerLabel: 'Register Now',
-    eventStartsAt: '2026-12-20T10:00:00+05:30',
+    eventStartsAt: '2026-12-06T10:00:00+05:30',
     updatedAt: '2026-09-04T06:30:05.202Z',
     domains: [],
     sections: [
